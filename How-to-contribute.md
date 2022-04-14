@@ -1,0 +1,1 @@
+Read the [guidence](https://asc-wiki.com/page/to-contributors/) and mail to the owner like [haoruilee](haoruileee@gmail.com) to become a member.
